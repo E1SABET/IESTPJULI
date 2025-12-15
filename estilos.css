@@ -1,0 +1,294 @@
+/* =========================
+   RESET GLOBAL
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(270deg, #e0f2fe, #f0fdfa, #fff7ed);
+    background-size: 600% 600%;
+    animation: fondoColor 20s ease infinite;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+/* =========================
+   FONDO DINÁMICO
+========================= */
+@keyframes fondoColor {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* =========================
+   BARRA SUPERIOR
+========================= */
+.top-bar {
+    background: linear-gradient(270deg, #1e3a8a, #0f766e, #16a34a);
+    background-size: 400% 400%;
+    animation: barraColor 10s ease infinite;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+}
+
+@keyframes barraColor {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* =========================
+   MENÚ PRINCIPAL
+========================= */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 45px;
+    background: linear-gradient(270deg, #0f766e, #1e3a8a);
+    background-size: 400% 400%;
+    animation: menuColor 12s ease infinite;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+@keyframes menuColor {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.menu .logo {
+    font-size: 34px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #fde047, #38bdf8, #22c55e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: logoFlota 3s ease-in-out infinite;
+}
+
+@keyframes logoFlota {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.menu ul li a {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform .3s ease;
+}
+
+.menu ul li a:hover {
+    transform: scale(1.1);
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+    height: 560px;
+    background:
+        linear-gradient(
+            rgba(30, 58, 138, 0.85),
+            rgba(15, 118, 110, 0.85)
+        ),
+        url("imagenes.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* =========================
+   TEXTO HERO
+========================= */
+.overlay {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.overlay h1 {
+    font-size: 64px;
+    font-weight: 900;
+    background: linear-gradient(270deg, #fde047, #38bdf8, #22c55e);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: tituloColor 6s ease infinite, tituloEntrada 1.5s ease forwards;
+}
+
+@keyframes tituloColor {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes tituloEntrada {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.overlay p {
+    font-size: 26px;
+    color: #e0f2fe;
+    max-width: 950px;
+    animation: textoSube 2s ease forwards;
+}
+
+@keyframes textoSube {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================
+   SCROLL ANIMADO
+========================= */
+.anim {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 1s ease;
+}
+
+.anim.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================
+   NOSOTROS
+========================= */
+.nosotros {
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.nosotros h2 {
+    font-size: 46px;
+    background: linear-gradient(270deg, #1e3a8a, #0f766e, #22c55e);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: tituloColor 8s ease infinite;
+    margin-bottom: 25px;
+}
+
+.nosotros p {
+    font-size: 21px;
+    max-width: 920px;
+    margin: auto;
+}
+
+/* =========================
+   PROGRAMAS
+========================= */
+.programas {
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.programas h2 {
+    font-size: 46px;
+    background: linear-gradient(270deg, #0f766e, #1e3a8a);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: tituloColor 8s ease infinite;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 45px;
+    margin-top: 60px;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+.card {
+    background: linear-gradient(180deg, #ae56a5, #f0fdfa);
+    width: 320px;
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(225, 36, 36, 0.2);
+    transition: all .4s ease;
+}
+
+.card:hover {
+    transform: translateY(-22px) scale(1.08);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 23px;
+    margin: 20px;
+    color: #1e3a8a;
+}
+
+.card p {
+    font-size: 16px;
+    margin: 0 20px 28px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    background: linear-gradient(270deg, #1e3a8a, #0f766e, #16a34a);
+    background-size: 400% 400%;
+    animation: barraColor 12s ease infinite;
+    color: #ffffff;
+    text-align: center;
+    padding: 28px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+    .overlay h1 {
+        font-size: 38px;
+    }
+
+    .overlay p {
+        font-size: 18px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        gap: 18px;
+    }
+}
+
+
+
